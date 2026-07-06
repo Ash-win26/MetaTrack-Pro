@@ -6,11 +6,11 @@ MetaTrack Pro is a native, offline cybersecurity tool designed to bypass OS-leve
 ## Key Features
 
 **Zero-Trust Spoof Detection:** Instantly flags malicious files (like Windows Executables or Android APKs) that have been renamed to look like harmless `.pdf` or `.jpg` files.
-* 🧬 **Hex Signature Parsing:** Identifies underlying architectures (OOXML, PE32, ELF, ID3) by scanning the top 16 bytes of the raw hex stream.
-* 📸 **Deep EXIF Extraction:** Pulls hidden camera metadata, GPS tags, and timestamps from RAW and standard compressed image formats.
-* 🔒 **Zero-Server Architecture:** Analyzes raw memory bytes entirely natively in RAM. No data is ever uploaded to a server, ensuring absolute operational privacy.
-* 🧮 **Cryptographic Integrity:** Automatically generates SHA-256 hashes for rapid threat-database cross-referencing.
-* 📄 **One-Tap Reporting:** Generates a structured, timestamped markdown-style forensic report directly to the system clipboard.
+* Hex Signature Parsing:** Identifies underlying architectures (OOXML, PE32, ELF, ID3) by scanning the top 16 bytes of the raw hex stream.
+* Deep EXIF Extraction:** Pulls hidden camera metadata, GPS tags, and timestamps from RAW and standard compressed image formats.
+* Zero-Server Architecture:** Analyzes raw memory bytes entirely natively in RAM. No data is ever uploaded to a server, ensuring absolute operational privacy.
+* Cryptographic Integrity:** Automatically generates SHA-256 hashes for rapid threat-database cross-referencing.
+* One-Tap Reporting:** Generates a structured, timestamped markdown-style forensic report directly to the system clipboard.
 
 ## How It Works (Under the Hood)
 
